@@ -38,7 +38,7 @@ Total: **15,233** lines of code across **60** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 336 · **Forks**: 8 · **Open issues**: 11 · **Contributors**: 7
+- **Stars**: 339 · **Forks**: 8 · **Open issues**: 11 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **15,233** lines of code across **60** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 90d | 2026-09-28 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-30 | 4 | 2 | 0 | 1 | 0 | 15 |
-| 360d | 2026-01-01 | 14 | 26 | 0 | 10 | 1 | 151 |
-| last720d | 2025-01-06 | 14 | 26 | 0 | 10 | 1 | 177 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-29 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-07-01 | 4 | 2 | 0 | 1 | 0 | 15 |
+| 360d | 2026-01-02 | 14 | 26 | 0 | 10 | 1 | 151 |
+| last720d | 2025-01-07 | 14 | 26 | 0 | 10 | 1 | 177 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for ec lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:40:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:04:58Z._
